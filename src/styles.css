@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-canvas: #0c0c0d;
+  --color-surface: #151517;
+  --color-raised: #212124;
+  --color-line: #34343a;
+  --color-line-strong: #6b6b75;
+  --color-ink: #f4f4f5;
+  --color-muted: #a6a6af;
+  --color-warning: #f5b94a;
+  --color-danger: #ff7b72;
+  --color-good: #5fd38d;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.125rem;
+
+  --spacing-field: 0.75rem;
+  --spacing-item: 0.625rem;
+  --spacing-grid: 1.5rem;
+  --spacing-group: 2rem;
+  --spacing-title-content: 2.5rem;
+  --spacing-section: 4rem;
+  --spacing-inset: 1.5rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-canvas font-sans text-sm text-ink antialiased;
+  }
+  input,
+  select {
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md border border-line bg-raised px-4 whitespace-nowrap;
+  }
+  .button:hover:not(:disabled) {
+    @apply bg-line;
+  }
+  .button:disabled {
+    @apply cursor-not-allowed text-line-strong;
+  }
+  .button-primary {
+    @apply border-ink bg-ink font-medium text-canvas;
+  }
+  .button-primary:hover:not(:disabled) {
+    @apply border-muted bg-muted;
+  }
+  .button-primary:disabled {
+    @apply border-line bg-raised text-line-strong;
+  }
+  .control {
+    @apply min-h-9 w-full rounded-md border border-line bg-canvas px-2;
+  }
+  .control[data-warning="true"] {
+    @apply border-warning;
+  }
+  .control[aria-invalid="true"] {
+    @apply border-danger;
+  }
+}
