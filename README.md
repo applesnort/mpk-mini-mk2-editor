@@ -23,7 +23,7 @@ The page has no server part. Your programs stay in your browser and on your keyb
 
 ## Status
 
-Reading is tested on a real MPK mini Mk II. **Writing is tested only with a simulated keyboard so far.** Save the four programs to files before your first write. If you try it, please [report the result](https://github.com/applesnort/mpk-mini-mk2-editor/issues).
+Reading and writing are tested on one real MPK mini Mk II with macOS 26: a changed program was written, took effect at once, and the other programs stayed the same. Save the four programs to files before your first write. If something goes wrong, please [open an issue](https://github.com/applesnort/mpk-mini-mk2-editor/issues).
 
 Other models (the first MPK mini, Mk 3, MPK mini Play) use other messages. The page does not connect to them.
 

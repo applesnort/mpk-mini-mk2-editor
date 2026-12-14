@@ -1,6 +1,6 @@
 # PRD: MPK mini Mk II Editor
 
-Status: In Progress
+Status: Complete
 
 ## Problem
 

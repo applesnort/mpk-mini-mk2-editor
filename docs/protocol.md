@@ -44,4 +44,4 @@ Offsets count from the `F0` byte and are decimal.
 
 - The replies for programs 0 to 4 come from one real keyboard. Decoding and encoding returns the same bytes.
 - `test-programs/every-field-different.mk2` has another value in each field. Akai's MPKMini Mk2 Editor 1.0.5 opened it, and the test expects the values that Akai's editor showed. Every value of the option lists was checked in the same way.
-- The write message has the same bytes as Akai's `.mk2` files. It is not yet checked on a real keyboard.
+- The write message has the same bytes as Akai's `.mk2` files. On one real keyboard, a write to program 1 and to program 0 changed the CC of knob 1, and all other bytes of programs 0 to 4 stayed the same.
